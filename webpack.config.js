@@ -78,8 +78,5 @@ export default {
     }),
     new MiniCssExtractPlugin(),
   ],
-  devServer: {
-    hot: true,
-  },
   ...(mode !== 'production' && { devtool: 'eval-cheap-module-source-map' })
 };
